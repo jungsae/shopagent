@@ -6,6 +6,7 @@ upstage.env
 *.env
 .env*
 !docs/upstage.env.example
+!backend/.env.example
 # 파이썬 캐시
 __pycache__/
 *.pyc
@@ -18,3 +19,10 @@ chat_view.html
 *.bin
 *.pt
 *.log
+
+# NestJS backend
+backend/node_modules/
+backend/dist/
+backend/coverage/
+backend/.env
+backend/.nestjs/
